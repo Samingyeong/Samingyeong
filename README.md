@@ -56,27 +56,6 @@
 
 <br/>
 
-## 💼 Experience
-
-인턴 경력
-
-<table>
-<tr>
-  <td align="center" width="220" nowrap><b>중앙백신연구소</b><br/><sub><code>2026.08 – 10</code></sub></td>
-  <td>🧪 <b>Frontend Developer</b> · 인턴<br/><sub>AI 병렬 개발 하네스 설계로 2주 개발 충돌 0 · 디자인 수정 요청 1건 6시간 → 10분 이내</sub><br/><sub><a href="https://github.com/Samingyeong/cavac-kiosk-game">Repository</a></sub></td>
-</tr>
-<tr>
-  <td align="center" width="220" nowrap><b>지팜 (G-FARM)</b><br/><sub><code>2026.07 – 08</code></sub></td>
-  <td>🐷 <b>Frontend Developer</b> · 인턴<br/><sub>운영 중인 스마트 축산 웹에 권한 그룹별 다중 카메라 모니터링 구현</sub></td>
-</tr>
-<tr>
-  <td align="center" width="220" nowrap><b>KETI 한국전자기술연구원</b><br/><sub><code>2025.01 – 02</code></sub></td>
-  <td>🔬 <b>연구원</b> · 지능융합SW연구센터<br/><sub>사용자가 찾는 기준으로 PBF 공정 데이터 조회부터 보고서 작성까지 한 서비스로 통합</sub></td>
-</tr>
-</table>
-
-<br/>
-
 ## 🌸 Projects
 
 학교 · 공모전 · 개인 프로젝트
@@ -159,6 +138,27 @@
 [![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/English_word_app)
 
 </td>
+</tr>
+</table>
+
+<br/>
+
+## 💼 Experience
+
+인턴 경력
+
+<table>
+<tr>
+  <td align="center" width="220" nowrap><b>중앙백신연구소</b><br/><sub><code>2026.08 – 10</code></sub></td>
+  <td>🧪 <b>Frontend Developer</b> · 인턴<br/><sub>AI 병렬 개발 하네스 설계로 2주 개발 충돌 0 · 디자인 수정 요청 1건 6시간 → 10분 이내</sub><br/><sub><a href="https://github.com/Samingyeong/cavac-kiosk-game">Repository</a></sub></td>
+</tr>
+<tr>
+  <td align="center" width="220" nowrap><b>지팜 (G-FARM)</b><br/><sub><code>2026.07 – 08</code></sub></td>
+  <td>🐷 <b>Frontend Developer</b> · 인턴<br/><sub>운영 중인 스마트 축산 웹에 권한 그룹별 다중 카메라 모니터링 구현</sub></td>
+</tr>
+<tr>
+  <td align="center" width="220" nowrap><b>KETI 한국전자기술연구원</b><br/><sub><code>2025.01 – 02</code></sub></td>
+  <td>🔬 <b>연구원</b> · 지능융합SW연구센터<br/><sub>사용자가 찾는 기준으로 PBF 공정 데이터 조회부터 보고서 작성까지 한 서비스로 통합</sub></td>
 </tr>
 </table>
 
