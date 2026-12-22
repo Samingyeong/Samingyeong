@@ -56,7 +56,30 @@
 
 <br/>
 
+## 💼 Experience
+
+인턴 경력
+
+<table>
+<tr>
+  <td align="center" width="220" nowrap><b>중앙백신연구소</b><br/><sub><code>2026.08 – 10</code></sub></td>
+  <td>🧪 <b>Frontend Developer</b> · 인턴<br/><sub>AI 병렬 개발 하네스 설계로 2주 개발 충돌 0 · 디자인 수정 요청 1건 6시간 → 10분 이내</sub><br/><sub><a href="https://github.com/Samingyeong/cavac-kiosk-game">Repository</a></sub></td>
+</tr>
+<tr>
+  <td align="center" width="220" nowrap><b>지팜 (G-FARM)</b><br/><sub><code>2026.07 – 08</code></sub></td>
+  <td>🐷 <b>Frontend Developer</b> · 인턴<br/><sub>운영 중인 스마트 축산 웹에 권한 그룹별 다중 카메라 모니터링 구현</sub></td>
+</tr>
+<tr>
+  <td align="center" width="220" nowrap><b>KETI 한국전자기술연구원</b><br/><sub><code>2025.01 – 02</code></sub></td>
+  <td>🔬 <b>연구원</b> · 지능융합SW연구센터<br/><sub>사용자가 찾는 기준으로 PBF 공정 데이터 조회부터 보고서 작성까지 한 서비스로 통합</sub></td>
+</tr>
+</table>
+
+<br/>
+
 ## 🌸 Projects
+
+학교 · 공모전 · 개인 프로젝트
 
 <table>
 <tr>
@@ -74,14 +97,14 @@
 </td>
 <td width="50%" valign="top">
 
-#### 💉 중앙백신연구소 키오스크
-<sub>`인턴 · FE 4명` · 2026.08–10</sub>
+#### 🧸 ON-KID &nbsp;🏆 우수상
+<sub>`팀장` · 2026.05</sub>
 
-국제포럼 전시 부스용 오프라인 키오스크. **AI 병렬 개발 하네스**를 설계해 2주 집중 개발을 충돌 없이 완료
+청각·시각장애 아동이 **막히는 지점을 기준으로** 화면을 나눈 AI 동화 학습 플랫폼. 2일 만에 구현
 
-<sub>**React · TypeScript · Electron**</sub>
+<sub>**React · TypeScript · Node.js**</sub>
 
-[![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/cavac-kiosk-game)
+[![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/On-kid-hackcamp)
 
 </td>
 </tr>
@@ -89,7 +112,7 @@
 <td width="50%" valign="top">
 
 #### 🌡️ DED 공정 모니터링
-<sub>`개인` · 2025.07–2026.02</sub>
+<sub>`한밭대 3D프린팅 연구실` · 2025.07–2026.02</sub>
 
 이상 감지부터 **공정 중지·데이터 저장까지 한 화면**에서 처리하는 실시간 모니터링 시스템
 
@@ -114,14 +137,14 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🧸 ON-KID &nbsp;🏆 우수상
-<sub>`팀장` · 2026.05</sub>
+#### 🚲 타밭슈 &nbsp;🏆 우수상
+<sub>`PM·프론트엔드 · 5명` · 2024</sub>
 
-청각·시각장애 아동이 **막히는 지점을 기준으로** 화면을 나눈 AI 동화 학습 플랫폼. 2일 만에 구현
+한밭대 학생을 위한 **큐싱 피해 방지** 공유 자전거 앱. 컴퓨터공학과 경진대회 우수상
 
-<sub>**React · TypeScript · Node.js**</sub>
+<sub>**Kotlin · Flask · MongoDB**</sub>
 
-[![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/On-kid-hackcamp)
+[![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/COME-tabatshu-team)
 
 </td>
 <td width="50%" valign="top">
@@ -136,29 +159,6 @@
 [![repository](https://img.shields.io/badge/Repository-FF8FB3?style=flat-square&logo=github&logoColor=white)](https://github.com/Samingyeong/English_word_app)
 
 </td>
-</tr>
-</table>
-
-<br/>
-
-## 💼 Experience
-
-<table>
-<tr>
-  <td align="center" width="220" nowrap><b>중앙백신연구소</b><br/><sub><code>2026.08 – 10</code></sub></td>
-  <td>🧪 <b>Frontend Developer</b> · 인턴<br/><sub>AI 병렬 개발 하네스 설계로 2주 개발 충돌 0 · 디자인 수정 요청 1건 6시간 → 10분 이내</sub></td>
-</tr>
-<tr>
-  <td align="center" width="220" nowrap><b>지팜 (G-FARM)</b><br/><sub><code>2026.07 – 08</code></sub></td>
-  <td>🐷 <b>Frontend Developer</b> · 인턴<br/><sub>운영 중인 스마트 축산 웹에 권한 그룹별 다중 카메라 모니터링 구현</sub></td>
-</tr>
-<tr>
-  <td align="center" width="220" nowrap><b>한밭대 3D Printing Center</b><br/><sub><code>2023.06 – 2026.02</code></sub></td>
-  <td>🖥️ <b>학생연구원</b><br/><sub>이상 감지 → 공정 중지 → 저장을 한 화면으로 연결 · 연구 문서 RAG 검색 도입</sub></td>
-</tr>
-<tr>
-  <td align="center" width="220" nowrap><b>KETI 한국전자기술연구원</b><br/><sub><code>2025.01 – 02</code></sub></td>
-  <td>🔬 <b>연구원</b> · 지능융합SW연구센터<br/><sub>사용자가 찾는 기준으로 PBF 공정 데이터 조회부터 보고서 작성까지 한 서비스로 통합</sub></td>
 </tr>
 </table>
 
@@ -209,6 +209,7 @@
 
 ## 🌈 Extra Activities
 
+- 국립한밭대학교 3D프린팅센터 학생연구원 `2023.06 - 2026.02`
 - 국립한밭대학교 학생홍보대사 '한벗' `2022.03 - 2025.02`
 - 도전 K-스타트업 학생리그 학생 창업유망팀 300 선정 `2023`
 - 대전시 대학생 홍보대사 `2024.03 - 2025.12`
